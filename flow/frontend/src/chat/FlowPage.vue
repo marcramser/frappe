@@ -89,9 +89,9 @@
 					:plus-lists="plusLists"
 					new-chat-mode-right
 				>
-					<template #below="{ starting }">
-						<p v-if="starting && !inPanel" class="mt-2 px-3 text-center text-sm text-ink-gray-5">
-							{{ __("Flow is in beta and can make mistakes") }}
+					<template #below>
+						<p class="mt-2 px-3 text-center text-sm text-ink-gray-5">
+							{{ __("Flow is an AI assistant and can make mistakes. Check important information.") }}
 						</p>
 					</template>
 					<!-- a new chat's agent and skills, as buttons beside the + -->
